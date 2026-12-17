@@ -1,7 +1,7 @@
 # Team E – Reproducibility package
 
 Interactive Information Visualization HS2026, University of St.Gallen.
-Eye-tracking study: do people prefer a restaurant menu with AI-generated or authentic food photographs? Two menus (A: Maison Vigne, B: Casa Verde) are each shown twice side by side; only the food images differ.
+Eye-tracking study: Do AI-generated food images change how people look at a menu? Two menus (A: Maison Vigne, B: Casa Verde) are each shown twice side by side; only the food images differ.
 
 ## Contents
 
